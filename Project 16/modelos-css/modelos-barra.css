@@ -1,0 +1,21 @@
+.barra-modelos {
+  position: relative;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 22px;
+  padding: 9px 16px;
+  background: #fff7d6;
+  color: #3a2f00;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 0.85rem;
+  border-bottom: 1px solid #e8d98a;
+}
+
+.barra-modelos a {
+  color: #3a2f00;
+  font-weight: 700;
+  text-decoration: underline;
+}
