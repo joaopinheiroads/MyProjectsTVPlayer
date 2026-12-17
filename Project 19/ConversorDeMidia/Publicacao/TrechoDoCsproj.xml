@@ -1,0 +1,29 @@
+<PropertyGroup>
+  <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+  <Install>true</Install>
+  <UpdateEnabled>true</UpdateEnabled>
+  <UpdateMode>Foreground</UpdateMode>
+  <UpdateInterval>4</UpdateInterval>
+  <UpdateIntervalUnits>Weeks</UpdateIntervalUnits>
+  <UpdatePeriodically>false</UpdatePeriodically>
+  <UpdateRequired>false</UpdateRequired>
+  <MapFileExtensions>true</MapFileExtensions>
+  <ProductName>Conversor de Mídia</ProductName>
+  <PublisherName>TV Player</PublisherName>
+  <SuiteName>TV Player</SuiteName>
+  <MinimumRequiredVersion>1.0.1.22</MinimumRequiredVersion>
+  <ApplicationRevision>33</ApplicationRevision>
+  <ApplicationVersion>1.0.1.33</ApplicationVersion>
+  <BootstrapperEnabled>true</BootstrapperEnabled>
+</PropertyGroup>
+<ItemGroup>
+  <Content Include="ffmpeg.exe">
+    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+  </Content>
+  <Content Include="ffprobe.exe">
+    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+  </Content>
+  <Content Include="handbrake.exe">
+    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+  </Content>
+</ItemGroup>
